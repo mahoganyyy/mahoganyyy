@@ -4,7 +4,7 @@
 
 - 🔭 **Working on** [WalletWise](https://github.com/mahoganyyy/WalletWise), a C++ finance tracker that runs in the terminal.
 - 🎓 **Team project** · Prodi Radar helps students explore 5,140 study programs across 145 Indonesian public universities.
-- 🌱 **Currently learning** C++ and web development with HTML, CSS, and JavaScript.
+- 🌱 **Currently learning** C++ and Python.
 - 💬 **Ask me about** comparing UTBK options or building your first command-line app.
 - ⚡ **Fun fact** · I started [writing C++](https://github.com/mahoganyyy/latihan-cpp) before my first day of college.
 
@@ -19,7 +19,7 @@
 
 ### 🛠️ Tech Stack & Tools
 
-![C++, HTML, CSS, JavaScript, Git, GitHub](https://skillicons.dev/icons?i=cpp,html,css,js,git,github)
+![C++ and Python](https://skillicons.dev/icons?i=cpp,py)
 
 ---
 
@@ -29,6 +29,5 @@
   <img width="72%" src="https://streak-stats.demolab.com?user=mahoganyyy&amp;theme=tokyonight&amp;hide_border=true" alt="Malik's total contributions, current streak and longest streak" />
 </p>
 <p align="center">
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahoganyyy&amp;theme=tokyonight" alt="GitHub activity for mahoganyyy" />
-  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mahoganyyy&amp;theme=tokyonight" alt="Top languages by repository" />
+  <img width="50%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mahoganyyy&amp;theme=tokyonight" alt="GitHub activity for mahoganyyy" />
 </p>
