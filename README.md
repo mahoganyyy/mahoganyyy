@@ -13,6 +13,7 @@
 ### 🌐 Connect with Me
 
 [![GitHub profile](https://img.shields.io/badge/GitHub-mahoganyyy-242938?style=for-the-badge&logo=github)](https://github.com/mahoganyyy)
+[![Instagram @malikmahogany](https://img.shields.io/badge/Instagram-malikmahogany-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/malikmahogany)
 [![Say hi in a public GitHub issue](https://img.shields.io/badge/Say_Hi-5865F2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahoganyyy/mahoganyyy/issues/new?title=Hi%20Malik%21)
 
 ---
