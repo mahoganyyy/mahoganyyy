@@ -5,8 +5,7 @@
 - 🔭 **Working on** [WalletWise](https://github.com/mahoganyyy/WalletWise), a C++ finance tracker that runs in the terminal.
 - 🎓 **Team project** · Prodi Radar helps students explore 5,140 study programs across 145 Indonesian public universities.
 - 🌱 **Currently learning** C++ and Python.
-- 💬 **Ask me about** comparing UTBK options or building your first command-line app.
-- ⚡ **Fun fact** · I started [writing C++](https://github.com/mahoganyyy/latihan-cpp) before my first day of college.
+- ⚡ **Fun fact** · I started [writing C++](https://github.com/mahoganyyy/latihan-cpp) before my first day of college. Learning coding while AI is taking over lol
 
 ---
 
