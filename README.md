@@ -2,9 +2,10 @@
 
 ### College Student & Aspiring Software Developer
 
+- 🍡 **Building** [Mochi](https://github.com/mahoganyyy/mochi), an ESP32 desk companion with five OLED expressions. Pet it six times in a row and it gets mad. [Try it in Wokwi](https://wokwi.com/projects/484398779089297409).
 - 🔭 **Working on** [WalletWise](https://github.com/mahoganyyy/WalletWise), a C++ finance tracker that runs in the terminal.
 - 🎓 **Team project** · Prodi Radar helps students explore 5,140 study programs across 145 Indonesian public universities.
-- 🌱 **Currently learning** C++ and Python.
+- 🌱 **Currently learning** C++, Python, and embedded programming with ESP32.
 - ⚡ **Fun fact** · I started [writing C++](https://github.com/mahoganyyy/latihan-cpp) before my first day of college. Learning coding while AI is taking over lol
 
 ---
@@ -19,7 +20,7 @@
 
 ### 🛠️ Tech Stack & Tools
 
-![C++ and Python](https://skillicons.dev/icons?i=cpp,py)
+![C++, Python, and Arduino](https://skillicons.dev/icons?i=cpp,py,arduino)
 
 ---
 
